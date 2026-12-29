@@ -1,0 +1,9 @@
+* text=auto
+*.cmd text eol=crlf
+*.ini text eol=crlf
+*.md text eol=lf
+*.py text eol=lf
+*.uasset binary
+*.umap binary
+*.fbx binary
+*.png binary
