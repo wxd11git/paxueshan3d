@@ -32,3 +32,4 @@ for k,(horizon,mid,high,sunset,shadow,glint) in enumerate(zip(
     sky[:,:,k]=base*(1-clouds*.87)+cloud*clouds*.87+np.exp(-radius/7)*[113,115,105][k]+(1-ramp(radius,.79,1.12))*195
 sky+=rng.normal(0,.68,(H,W,1)).astype('f')
 Image.fromarray(np.clip(sky,0,255).astype(np.uint8)).save(Path('SourceArt')/'WinterGlow.png')
+

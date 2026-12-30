@@ -34,3 +34,4 @@ for name in ['HearthRoom','Flurries']:
     body.set_editor_property('collision_trace_flag',u.CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE)
     body.set_editor_property('double_sided_geometry',True)
     assets.save_loaded_asset(mesh,False)
+

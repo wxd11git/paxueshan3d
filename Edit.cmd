@@ -1,2 +1,8 @@
 @echo off
-call "%~dp0Play.cmd" edit
+setlocal
+cd /d "%~dp0"
+set "UE-LocalDataCachePath=%~dp0Cache"
+set "TEMP=%~dp0Temp"
+set "TMP=%TEMP%"
+if not exist "%TEMP%" mkdir "%TEMP%"
+start "" "D:\Administrator\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe" "%~dp0Alpine.uproject" -ExecCmds="py D:/GameDev/Projects/Unreal/Alpine/Tools/view.py" -nosplash -NoP4

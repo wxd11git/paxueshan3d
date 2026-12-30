@@ -96,3 +96,4 @@ for layer,items in groups.items():
     print(layer,len(V),len(F),slots,flush=True)
     bpy.ops.export_scene.fbx(filepath=str(root/(layer+'.fbx')),use_selection=True,object_types={'MESH'},use_mesh_modifiers=False,axis_forward='-Y',axis_up='Z',apply_unit_scale=True,bake_anim=False,mesh_smooth_type='FACE')
     inst.select_set(False)
+

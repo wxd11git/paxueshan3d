@@ -150,3 +150,4 @@ flakes=mesh('Flurries',points,faces,[0]*len(faces),['Flurries'])
 layer=flakes.data.uv_layers.new()
 for loop in flakes.data.loops:layer.data[loop.index].uv=coords[loop.vertex_index]
 save(flakes,'Flurries')
+
